@@ -1,0 +1,34 @@
+<html>
+<head>
+<title>Картинки</title>
+</head>
+
+<body>
+
+<h1 align="center">Из Евгения Онегина</h1>
+
+<table border="0" cellspacing="0">
+
+<tr>
+
+<td>
+<img src="Pushkin.jpg" hspace="30">
+</td>
+
+<td>
+Любви все возрасты покорны;<br>
+Но юным, девственным сердцам<br>
+Её порывы благотворны,<br>
+Как бури вешние полям.
+</td>
+
+<td>
+<img src="Balet.jpg" hspace="30">
+</td>
+
+</tr>
+
+</table>
+
+</body>
+</html>

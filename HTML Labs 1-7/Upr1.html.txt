@@ -1,0 +1,14 @@
+<html>
+<head>
+<title>Простейший документ</title>
+</head>
+
+<body>
+
+<h1 align="center">Простейший HTML документ</h1>
+
+Это моя первая HTML страница.
+
+</body>
+
+</html>

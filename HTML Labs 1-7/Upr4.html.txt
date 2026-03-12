@@ -1,0 +1,19 @@
+<html>
+<head>
+<title>Темы лабораторных</title>
+</head>
+
+<body>
+
+<h1 align="center">Темы лабораторных работ</h1>
+
+<ul>
+
+<li><a href="Upr1.html">Простейший документ</a>
+<li><a href="Upr2.html">Таблица</a>
+<li><a href="Upr3.html">Картинки</a>
+
+</ul>
+
+</body>
+</html>

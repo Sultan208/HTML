@@ -1,0 +1,14 @@
+<html>
+
+<frameset rows="30%,70%">
+
+<frame src="Upr1.html">
+
+<frameset cols="30%,70%">
+<frame src="Upr2.html">
+<frame src="Upr3.html">
+</frameset>
+
+</frameset>
+
+</html>

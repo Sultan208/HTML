@@ -1,0 +1,44 @@
+<html>
+
+<head>
+
+<style>
+
+body{
+font-family: Arial;
+font-size:14pt;
+color: rgb(0,51,102);
+}
+
+a:link{
+color: blue;
+}
+
+a:visited{
+color: black;
+}
+
+a:hover{
+color: green;
+}
+
+a:active{
+color: white;
+background: gray;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Пример CSS</h1>
+
+<p>Это пример оформления страницы.</p>
+
+<a href="#">Пример ссылки</a>
+
+</body>
+
+</html>
